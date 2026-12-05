@@ -6,7 +6,7 @@ source_type: url
 url: "https://mcp.taoswap.org/mcp"
 path: ""
 author: "Taoswap (Kusanagi Ventures)"
-status: captured
+status: verified
 tags: [taoswap, bittensor, tooling, mcp, data, crypto-rails]
 ---
 
@@ -28,7 +28,8 @@ and the Official MCP Registry record for `org.taoswap/mcp` (v0.4.1, streamable-h
   updates before they run.
 - **Auth:** none declared. claude.ai / Claude mobile: add as a custom connector.
 - **Cloud sessions:** the host must be on the environment's allowed list, otherwise the
-  agent proxy refuses the tunnel (seen 2026-12-05).
+  agent proxy refuses the tunnel. The personal `Bitcoin-vs-Banks` environment (created
+  2026-12-05) allows `mcp.taoswap.org` and `everygen.ai`.
 
 ## Tools (all read-only against `api.taoswap.org`, except `prepare_*`)
 - Subnets and prices: `list_subnets`, `get_subnet`, `get_subnet_candles`,
@@ -56,8 +57,9 @@ and the Official MCP Registry record for `org.taoswap/mcp` (v0.4.1, streamable-h
 - Bittensor is a live example of a crypto rail with on-chain staking, swaps and settlement.
   Useful as a *data* source for the `#settlement`, `#fees` and `#stability` threads when a
   like-for-like, non-Bitcoin crypto comparison is needed. Not an endorsement; no price talk.
-- Confidence: tool list and auth are as documented by the vendor; not yet exercised from
-  this repo (host blocked in the cloud session).
+- Confidence: high. Verified 2026-12-05 from a cloud session once `mcp.taoswap.org` was on
+  the environment's allowed hosts: `initialize` returned server v0.4.1 and `tools/list`
+  returned the 24 tools above, no auth required.
 
 ## Open questions
 - Rate limits per operation (see `taoswap://operations`).
