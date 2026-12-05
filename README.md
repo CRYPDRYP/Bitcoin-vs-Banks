@@ -65,7 +65,7 @@ start of every session via a `SessionStart` hook.
 
 ```
 .
-├── .mcp.json                  # registers the Everygen remote MCP server (OAuth via /mcp)
+├── .mcp.json                  # remote MCP servers: Everygen (OAuth via /mcp), Taoswap (no auth)
 ├── .claude/
 │   ├── settings.json          # registers the SessionStart memory hook
 │   ├── hooks/

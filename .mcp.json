@@ -3,6 +3,10 @@
     "everygen": {
       "type": "http",
       "url": "https://everygen.ai/api/mcp"
+    },
+    "taoswap": {
+      "type": "http",
+      "url": "https://mcp.taoswap.org/mcp"
     }
   }
 }
